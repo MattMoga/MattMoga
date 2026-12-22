@@ -1,10 +1,10 @@
-# 💫 About Me:
-A 3rd year Computer Science Student at Toronto Metropolitan University with a strong interest in understanding programming fundamentals and exploring how things work at a lower level. Passionate about full-stack application development, problem solving, and system design.
+# 🧑‍💻 About Me:
+A 3rd year Computer Science Student at Toronto Metropolitan University with a strong interest in understanding programming fundamentals and exploring how things work at a lower level. Passionate about full-stack application development, problem solving, and system design. My hobbies outside of programming include weightlifting, playing basketball and football (the European one), watching UFC, and gaming (Roblox, chess.com, Krillion, etc).
 + 📫 How to reach me: matthew.moga@torontomu.ca
 + 📖 Currently reading **Code: The Hidden Language of Computer Hardware and Software** by Charles Petzold
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/matthew-moga) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@mattm7110) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:matthew.moga@torontomu.ca) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/matthew-moga) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@mattm7110) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:matthew.moga@torontomu.ca)
 
 <!---
 # 💻 Tech Stack:
