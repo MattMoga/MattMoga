@@ -17,7 +17,6 @@ A 3rd year Computer Science Student at Toronto Metropolitan University with a st
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=MattMoga&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=MattMoga&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4)
 ![](https://github-profile-trophy.vercel.app/?username=MattMoga&theme=tokyonight)
 
 ### ✍️ Random Dev Quote
